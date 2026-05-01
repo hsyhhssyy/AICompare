@@ -1,4 +1,4 @@
-User: 
+# User: 
 咨询一个问题,你觉得对localstorage和indexxeddb持久化内容的migration,是每个组件自己负责?还是统一?
 主要是持久化本身是各自负责的
 
@@ -86,7 +86,7 @@ document-storage.ts 里，world document 也有自己的 normalizeWorldDocument�
 
 如果你愿意，我可以下一步直接帮你把这套约定抽成一个最小可落地的 migration API，顺手贴合你现在的 browser-storage.ts 和几个现有持久化点给出具体设计。
 
-User: 你先给我列出一个修改计划，先不要修改，我看一下
+# User: 你先给我列出一个修改计划，先不要修改，我看一下
 
 GitHub Copilot: 修改计划如下，先不动代码。
 

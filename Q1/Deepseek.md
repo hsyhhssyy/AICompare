@@ -1,4 +1,4 @@
-User: 
+# User: 
 咨询一个问题,你觉得对localstorage和indexxeddb持久化内容的migration,是每个组件自己负责?还是统一?
 主要是持久化本身是各自负责的
 
@@ -116,7 +116,7 @@ function readWithMigration<T>(slot: VersionedStorageSlot<T>): T | null {
 
 这是 React/Redux 社区（Redux Persist migrations）、IndexedDB 社区（Dexie.js versioning）都验证过的模式。你的项目规模（4 个持久化点）完全不需要一个中央调度器，但把 normalize 模式抽象成可复用的工具函数，能减少未来的样板代码和遗漏风险。
 
-User: 你先给我列出一个修改计划，先不要修改，我看一下
+# User: 你先给我列出一个修改计划，先不要修改，我看一下
 
 GitHub Copilot: 让我先完整阅读相关文件，确保计划准确。 
 
